@@ -1,0 +1,7 @@
+decimal=int(input("Enter a number in decimal system: \t"))
+to_binary=bin(decimal)
+print(f"Converting {decimal} to binary is {to_binary}")
+to_octa=oct(decimal)
+print(f"Converting {decimal} to octa is {to_octa}")
+to_hexa=hex(decimal)
+print(f"Converting {decimal} to hexa is {to_hexa}")

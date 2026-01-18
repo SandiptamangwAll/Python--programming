@@ -1,0 +1,16 @@
+# 7. WAP to check whether a number enter by the user is Prime or Not
+n= int(input("Enter a number: \t"))
+
+flag=0
+if n<=1:
+    print("Not a prime number")
+else:
+    for i in range(2,n):
+        if n%i==0:
+         flag=1
+        break
+    
+    if flag==0:
+        print("Prime number")
+    else:
+        print("Not a prime number")
